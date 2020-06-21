@@ -9,4 +9,3 @@
 
 Screenshot of instruction and Code
 <a href="https://imgur.com/c1BeEpF"><img src="https://i.imgur.com/c1BeEpF.png" title="source: imgur.com" /></a>
-![](https://imgur.com/c1BeEpF)
