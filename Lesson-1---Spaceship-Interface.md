@@ -7,5 +7,10 @@
 * 3 x 220 Ohm Resistors
 * 1 x 10k Ohm Resistor
 
-Screenshot of instruction and Code
+**Screenshot of instruction and Code**
 <a href="https://imgur.com/c1BeEpF"><img src="https://i.imgur.com/c1BeEpF.png" title="source: imgur.com" /></a>
+
+[Link to Youtube Video](https://youtu.be/QvI-yxnblAA)
+
+**Things Learned**
+Lesson 1 was mostly about getting my feet wet. Having not used GitHub before, I learned a lot by clicking around and doing some research. During the setup of the project I noticed some discrepancies in the instructions and source code but was easily able to make the appropriate modification to get the project to work correctly.
