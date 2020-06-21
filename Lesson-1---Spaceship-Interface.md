@@ -8,4 +8,4 @@
 * 1 x 10k Ohm Resistor
 
 Screenshot of instruction and Code
-![](https://imgur.com/a/wGcZACV)
+![](https://imgur.com/c1BeEpF)
