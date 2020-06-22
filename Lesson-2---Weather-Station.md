@@ -1,4 +1,4 @@
-**Lesson 1**: involves using a simple program to simulate a home weather station. This is done by reading values from a temperature sensor which provides a "humidity" reading and a "temperature" reading in Celsius. The project also included connecting the ESP-01 wifi adapter so that you can write your readings online, however there appears to be a disconnect in the configuration making it difficult to setup through standard methods.
+**Lesson 2**: involves using a simple program to simulate a home weather station. This is done by reading values from a temperature sensor which provides a "humidity" reading and a "temperature" reading in Celsius. The project also included connecting the ESP-01 wifi adapter so that you can write your readings online, however there appears to be a disconnect in the configuration making it difficult to setup through standard methods.
 
 **Components used:**
 * Arduino Uno R3
