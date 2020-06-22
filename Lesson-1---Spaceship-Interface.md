@@ -13,4 +13,5 @@
 [Link to Youtube Video](https://youtu.be/QvI-yxnblAA)
 
 **Things Learned**
+
 Lesson 1 was mostly about getting my feet wet. Having not used GitHub before, I learned a lot by clicking around and doing some research. During the setup of the project I noticed some discrepancies in the instructions and source code but was easily able to make the appropriate modification to get the project to work correctly.
