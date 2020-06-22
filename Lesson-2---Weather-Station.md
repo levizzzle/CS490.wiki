@@ -6,9 +6,10 @@
 * DHT11 Temperature Sensor
 * QAPASS 16x2 LCD Screen
 
-**Screenshot of instruction and Code**
+**Screenshot of Code**
 <a href="https://imgur.com/s2dhong"><img src="https://i.imgur.com/s2dhong.png" title="source: imgur.com" /></a>
-
+**Screenshot of LCD display reading values**
+<a href="https://imgur.com/oSUaUeO"><img src="https://i.imgur.com/oSUaUeO.jpg" title="source: imgur.com" /></a>
 [Link to Youtube Video](https://youtu.be/W2S_s0Q2UUE)
 
 **Things Learned**
