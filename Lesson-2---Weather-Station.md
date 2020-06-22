@@ -12,4 +12,5 @@
 [Link to Youtube Video](https://youtu.be/W2S_s0Q2UUE)
 
 **Things Learned**
+
 Lesson 2 was beneficial for learning how to integrate sensors and how to read data into the serial monitor. An added benefit was utilizing the LCD monitor to experience how to use analog input pins and display text as well as values. I learned a good deal attempting to troubleshoot the ESP-01 wifi setup however was not successful in getting it to work.
