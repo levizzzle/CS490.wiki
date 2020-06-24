@@ -8,7 +8,7 @@
 * Pi Camera 
 * Twitter API
 
-**Screenshot 2 of Arduino & Sensor**
+**Screenshot of Arduino & Sensor**
 
 <a href="https://imgur.com/c3CQeWw"><img src="https://i.imgur.com/c3CQeWw.jpg" title="source: imgur.com" /></a>
 
