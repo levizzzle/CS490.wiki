@@ -8,6 +8,10 @@
 * Pi Camera 
 * Twitter API
 
+**Screenshot 2 of Arduino & Sensor**
+
+<a href="https://imgur.com/c3CQeWw"><img src="https://i.imgur.com/c3CQeWw.jpg" title="source: imgur.com" /></a>
+
 **Screenshot of Arduino Code**
 
 <a href="https://imgur.com/JDpKjKa"><img src="https://i.imgur.com/JDpKjKa.png" title="source: imgur.com" /></a>
@@ -15,10 +19,6 @@
 **Screenshot of Python Code**
 
 <a href="https://imgur.com/cGMFbfI"><img src="https://i.imgur.com/cGMFbfI.png" title="source: imgur.com" /></a>
-
-**Screenshot 2 of Arduino & Sensor**
-
-<a href="https://imgur.com/c3CQeWw"><img src="https://i.imgur.com/c3CQeWw.jpg" title="source: imgur.com" /></a>
 
 [Link to Youtube Video](https://youtu.be/SFrmURoqcC8)
 
