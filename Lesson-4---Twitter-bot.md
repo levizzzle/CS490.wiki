@@ -10,18 +10,18 @@
 
 **Screenshot of Arduino Code**
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/QRNylBs"><a href="//imgur.com/a/QRNylBs"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<a href="https://imgur.com/JDpKjKa"><img src="https://i.imgur.com/JDpKjKa.png" title="source: imgur.com" /></a>
 
-**Screenshot 1 of Thingspeak Graph**
+**Screenshot of Python Code**
 
-<a href="https://imgur.com/bPvdw4G"><img src="https://i.imgur.com/bPvdw4G.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/cGMFbfI"><img src="https://i.imgur.com/cGMFbfI.png" title="source: imgur.com" /></a>
 
-**Screenshot 2 of Thingspeak Graph**
+**Screenshot 2 of Arduino & Sensor**
 
-<a href="https://imgur.com/ptWXOiM"><img src="https://i.imgur.com/ptWXOiM.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/c3CQeWw"><img src="https://i.imgur.com/c3CQeWw.jpg" title="source: imgur.com" /></a>
 
 [Link to Youtube Video](https://youtu.be/SFrmURoqcC8)
 
 **Things Learned**
 
-Lesson 3 required a good amount of problem solving in order to combine previously learned information related to sensors and combining them together. I was fortunate to find good material involving the ESP-01 and was able to utilize Thingspeak. This helped me learn how to send data to a web server using an API key. I was able to appropriately duplicate the send message functions to display all 8 readings on Thingspeak, creating a nice display of change over time.
+Lesson 4 had a lot of different steps and many of them if missed or done incorrectly would keep you from moving forward. I learned how to use SSH to communicate and transfer files to the Raspberry Pi. I also learned how to read data from serial into a python script. I enjoying learning about how to use the Raspberry Pi camera as there are many applications for this. After going through the Twitter bot tutorial I was able to research the various functions that Twython had to offer to gain additional insights on capabilities when having access to a platform API. 
