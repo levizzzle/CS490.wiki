@@ -1,4 +1,4 @@
-'''cpp
+```cpp
 
 //Libraries
 #include <LiquidCrystal_I2C.h>
@@ -51,4 +51,4 @@ void loop()
     }
 }
 
-'''
+```
