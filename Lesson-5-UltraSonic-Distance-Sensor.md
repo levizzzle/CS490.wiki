@@ -105,4 +105,4 @@ print ('"distance.txt" created with 10 seconds of distance readings')
 
 **Things Learned**
 
-Lesson 5 taught me how to use the HC-SR04 Distance Sensor and how conditions can be applied as part of the Arduino loop to create an alarm state. Additionally learned how to multiple pieces of data from serial using a loop and the time module. 
+Lesson 5 taught me how to use the HC-SR04 Distance Sensor and how conditions can be applied as part of the Arduino loop to create an alarm state. This presented the ability to have a different state on the LCD screen in as well as turning on the LED and buzzer. Additionally I learned how to gather multiple pieces of data from serial using a loop combined with the time module. I also learned how to write to a text file using python. 
