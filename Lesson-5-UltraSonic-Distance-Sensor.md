@@ -101,8 +101,8 @@ print ('"distance.txt" created with 10 seconds of distance readings')
 
 
 ```
-[Link to Youtube Video](https://youtu.be/azbW2ODq22I)
+[Link to Youtube Video](https://youtu.be/lFLI4UcXlVg)
 
 **Things Learned**
 
-Lesson 5 had a lot of different steps and many of them if missed or done incorrectly would keep you from moving forward. I learned how to use SSH to communicate and transfer files to the Raspberry Pi. I also learned how to read data from serial into a python script. I enjoying learning about how to use the Raspberry Pi camera as there are many applications for this. After going through the Twitter bot tutorial I was able to research the various functions that Twython had to offer to gain additional insights on capabilities when having access to a platform API. 
+Lesson 5 taught me how to use the HC-SR04 Distance Sensor and how conditions can be applied as part of the Arduino loop to create an alarm state. Additionally learned how to multiple pieces of data from serial using a loop and the time module. 
