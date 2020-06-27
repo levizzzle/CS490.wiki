@@ -19,7 +19,7 @@
 <a href="https://imgur.com/rU3PO8T"><img src="https://i.imgur.com/rU3PO8T.jpg" title="source: imgur.com" /></a>
 
 
-**Arduino Code**
+**Arduino Code------------------------------------------------**
 ```cpp
 //Libraries
 #include <LiquidCrystal_I2C.h>
@@ -74,7 +74,7 @@ void loop()
 ```
 
 
-**Python Code**
+**Python Code------------------------------------------------**
 ```python
 #Libraries
 import serial
