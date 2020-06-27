@@ -1,4 +1,4 @@
-'''cpp
+'''c
 //Libraries
 #include <LiquidCrystal_I2C.h>
 #include <HCSR04.h>
