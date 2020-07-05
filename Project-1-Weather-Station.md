@@ -471,4 +471,4 @@ while True:
 
 **Things Learned**
 
-Project 1 
+Project 1 was a test of compilation, not only did we learn how to combine sensors for reading data but we also combined methods of communication. We learned how to manage multiple sensor readings and how to send identical packages using bluetooth to communicate with the MIT App and serial to communicate with the Pi.This was important to sync up our "alarm state" when sensor readings passed the given threshold in both the application and in the Pi code controlling the LEDs. Most importantly however we learned how to communicate with each other to share tasks and effectively produce results as we constructed the project, tested individual layers, and resolved any hurdles.
