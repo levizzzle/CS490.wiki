@@ -10,7 +10,7 @@
 
 <a href="https://imgur.com/IzL97XB"><img src="https://i.imgur.com/IzL97XB.png" title="source: imgur.com" /></a>
 
-[Link to Youtube Video](https://youtu.be/WXHUw4xsF7g)
+[Link to Youtube Video](https://youtu.be/GkR9choqv4c)
 
 **Things Learned**
 
