@@ -71,8 +71,8 @@ module.exports = function(RED) {
 </script>
 ```
 
-[Link to Youtube Video](https://youtu.be/6tLQirv3FEA)
+[Link to Youtube Video](https://youtu.be/WXHUw4xsF7g)
 
 **Things Learned**
 
-Lesson 6 brought many of our previous lesson experience into play. First I learned how to connect ESP8266 and HC-05 modules. Next I learned how to create an application using MIT App Inventor and how to communicate with the Arduino using bluetooth. I learned how to use the Adafruit IO Dashboard and how to read data from ThingSpeak using python. Lastly was learning how to combine all of these application to create this all in one project.
+Lesson 7 introduced us to Node Red and much of it involved learning how to install the respective packages in the appropriate directory using command prompt. I learned the basics of running and using Node Red. I also learned how to create our own node and import it into Node Red. Lastly I learned how to implement the Arduino module into Node Red and how to send output to the desired output pins.
