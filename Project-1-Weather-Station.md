@@ -13,7 +13,7 @@ Due to the lack of LEDs BLUE/GREEN were used for "good" state while YELLOW/RED w
 * Seeed Grove - Light Sensor
 * PPD42 - Dust Sensor
 * HC-SR04 - UltraSonic Distance Sensor 
- * used to easily pass threshold and show MIT App notification & alarm LED state
+  * used to easily pass threshold and show MIT App notification & alarm LED state
 * HC-05 - Bluetooth Module
 * ESP8266 - Wifi Module
 
