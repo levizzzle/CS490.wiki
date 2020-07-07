@@ -1,6 +1,7 @@
 **Project/Exam 1**: Involves working as a group in order to accomplish multiple tasks composed from previous lessons. By the end of our project we have setup 5 different sensors connected directly to the Arduino Uno, we're passing the readings into the MIT App using bluetooth and to the Raspberry Pi using serial. Connected to the Pi we have 16 LEDs for a total of 8 different sensor readings. The design will show 8 green LEDs if all sensor data is in the appropriate range. If a sensor exceeds the threshold set, then the respective green LED turns off and it's coupled red LED turns on to represent it's alarm state. Inside the MIT App we are displaying all 8 sensor readings. Like the LEDs, a sensor that goes out of bounds will display a yellow background behind the value and a notification will flash across the screen to indicate which values have entered an alarm state. In addition to showing values in the MIT app, we are also utilizing the ThingSpeak and Adafruit IO Dashboard API's to pass and illustrate data over time.
 
-*Note: Due to the lack of LEDs BLUE/GREEN were used for "good" state while YELLOW/RED were used for "alarm" state
+**Note** 
+Due to the lack of LEDs BLUE/GREEN were used for "good" state while YELLOW/RED were used for "alarm" state
 
 **Components used:**
 * Arduino Uno R3
@@ -11,7 +12,7 @@
 * MQ135 - Gas Sensor
 * Seeed Grove - Light Sensor
 * PPD42 - Dust Sensor
-* HC-SR04 - UltraSonice Distance Sensor
+* HC-SR04 - UltraSonic Distance Sensor (used to easily pass threshold and show notification)
 * HC-05 - Bluetooth Module
 * ESP8266 - Wifi Module
 
@@ -470,6 +471,11 @@ while True:
             print("Failed to update AIO Dashboard\n")
 ```
 [Link to Youtube Video](https://youtu.be/a1Hpnr6lulM)
+
+**Teammates and Contribution**
+* Dylan - https://github.com/dagxk9/IoTStuff/wiki/Exam1
+ * * - Arduino & Sensor code
+* Tyler - 
 
 **Things Learned**
 
