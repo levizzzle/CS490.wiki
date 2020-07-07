@@ -476,9 +476,9 @@ while True:
 **Teammates and Contribution**
 * Dylan - https://github.com/dagxk9/IoTStuff/wiki/Exam1
   * Organized and compiled all Arduino & sensor code, performed research and communications
-* Tyler - 
+* Tyler - https://github.com/xyzen/CS490/wiki/Exam-1
   * Put together physical breadboard setup, worked on second pass python code, and did video presentation
-* Joshua (myself)
+* Joshua (myself) - This Wiki
   * Created MIT App, Network Diagram, Adafruit dashboard, first pass Python code, PowerPoint
 
 **Things Learned**
