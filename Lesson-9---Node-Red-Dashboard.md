@@ -1,4 +1,4 @@
-**Lesson 9**: Involves working with other nodes inside of Node Red and getting a feeling for the different variations of communication and manipulation of data. For this lesson we worked with the Change Node, Switch Node, Report By Exception Node, and the Range Node. I used a combination of other nodes to facilitate completion of this project such as the delay and trigger nodes as well.
+**Lesson 9**: Involved connecting Raspberry Pi compatible nodes into node-red and utilizing them to control input and output from the Pi. First we created a flow to turn an LED on or off. We combined this with a momentary button for physical control. We then read values from the DHT22 sensor and used the node-red dashboard to display current value in a gauge node and historical values in a chart.
 
 **Components used:**
 * Raspberry Pi
