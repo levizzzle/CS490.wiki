@@ -21,7 +21,7 @@
 **Screenshot of NAO bot bowing**
 <a href="https://imgur.com/Tpk3EXY"><img src="https://i.imgur.com/Tpk3EXY.png" title="source: imgur.com" /></a>
 
-[Link to Youtube Video](https://youtu.be/B_A8wTLzttQ)
+[Link to Youtube Video](https://youtu.be/nHZVGEsWEJo)
 
 **Things Learned**
 
