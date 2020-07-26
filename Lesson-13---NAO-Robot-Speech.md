@@ -2,6 +2,7 @@
 
 **Software used:**
 * Choregraphe NAO robot simulation
+
 **Blocks used**
 * Say
 * Hello
