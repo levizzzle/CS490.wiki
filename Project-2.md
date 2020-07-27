@@ -2,14 +2,16 @@
 
 **Contributions**
 
-Dylan wrote the code for the Arduino and the Python script to extract values, and helped with the wiki. Levi created this wiki, and built the node-red flow for node-red dashboard, Twitter and email. Tyler wired up the sensors, integrated and ran the code, and created the demo video.
+* Dylan wrote the code for the Arduino and the Python script to extract values, and helped with the wiki
+* Levi created this wiki, and built the node-red flow for node-red dashboard, Twitter and email
+* Tyler wired up the sensors, integrated and ran the code, and created the demo video.
 
 
 **Physical Setup**
 
 ![Physical components](https://cdn.discordapp.com/attachments/727617035328028737/737098825948201041/exam2.png)
 
-First, the following sketch was uploaded to the Arduino in order to set up, calibrate, and obtain readings from the sensors and print them to serial with a designated flag ('MSG'):
+* First, the following sketch was uploaded to the Arduino in order to set up, calibrate, and obtain readings from the sensors and print them to serial with a designated flag ('MSG'):
 
 ```c
 // Ultrasonic sensor variables
@@ -338,7 +340,7 @@ if __name__ == "__main__":
         get_data()
 ```
 
-Finally, the data is injected into node-red each time the CSV file is updated by Python. Each data value is passed to a separate node-red dashboard chart, while all eight data values are used to construct the "Status" message that is posted to Twitter and sent via email.
+* Finally, the data is injected into node-red each time the CSV file is updated by Python. Each data value is passed to a separate node-red dashboard chart, while all eight data values are used to construct the "Status" message that is posted to Twitter and sent via email.
 
 **Flow**
 
