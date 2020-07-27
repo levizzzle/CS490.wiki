@@ -362,7 +362,8 @@ if __name__ == "__main__":
 
 
 [Link to code](https://github.com/xyzen/CS490/tree/master/Exam2)
-
 [Link to Youtube](https://youtu.be/3crCLataI4A)
 
 **Things Learned**
+
+Project 2 taught us how to combine all the things we've learned across multiple devices and platforms. We've combined methods of communication, programming languages, and edge devices to create a complete system. From
