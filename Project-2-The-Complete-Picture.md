@@ -13,6 +13,7 @@
 
 * First, the following sketch was uploaded to the Arduino in order to set up, calibrate, and obtain readings from the sensors and print them to serial with a designated flag ('MSG'):
 
+** Arduino Code **
 ```c
 // Ultrasonic sensor variables
 const int trigPin = 12;
@@ -306,8 +307,9 @@ void send_data(){
 }
 ```
 
-Next, the following Python script is run on the Raspberry Pi in order to read from the serial connection with the Arduino and write the data to the CSV file that is being watched by node-red:
+* Next, the following Python script is run on the Raspberry Pi in order to read from the serial connection with the Arduino and write the data to the CSV file that is being watched by node-red:
 
+** Python Code **
 ```py
 #Libraries
 import sys
@@ -342,7 +344,7 @@ if __name__ == "__main__":
 
 * Finally, the data is injected into node-red each time the CSV file is updated by Python. Each data value is passed to a separate node-red dashboard chart, while all eight data values are used to construct the "Status" message that is posted to Twitter and sent via email.
 
-**Flow**
+**Node-Red Flow**
 
 ![node-red flow](https://cdn.discordapp.com/attachments/727617035328028737/737096663486693376/unknown.png)
 
