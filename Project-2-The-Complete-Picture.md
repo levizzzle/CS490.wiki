@@ -13,7 +13,7 @@
 
 * First, the following sketch was uploaded to the Arduino in order to set up, calibrate, and obtain readings from the sensors and print them to serial with a designated flag ('MSG'):
 
-** Arduino Code **
+**Arduino Code**
 ```c
 // Ultrasonic sensor variables
 const int trigPin = 12;
@@ -309,7 +309,7 @@ void send_data(){
 
 * Next, the following Python script is run on the Raspberry Pi in order to read from the serial connection with the Arduino and write the data to the CSV file that is being watched by node-red:
 
-** Python Code **
+**Python Code**
 ```py
 #Libraries
 import sys
