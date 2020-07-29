@@ -11,15 +11,19 @@
 * Python Scripted - Square or Triangle block
 
 **Screenshot of Choregraph block diagram**
+
 <a href="https://imgur.com/ivfpTKB"><img src="https://i.imgur.com/ivfpTKB.png" title="source: imgur.com" /></a>
 
 **Screenshots of NAO bot walking in a square**
+
 <a href="https://imgur.com/IXJzD1C"><img src="https://i.imgur.com/IXJzD1C.png" title="source: imgur.com" /></a>
 
 **Screenshot of NAO bot walking in a triangle**
+
 <a href="https://imgur.com/b368TYC"><img src="https://i.imgur.com/b368TYC.png" title="source: imgur.com" /></a>
 
 **Python code for Square or Triangle block**
+
 ```python
 class MyClass(GeneratedClass):
     def __init__(self):
@@ -113,4 +117,4 @@ class MyClass(GeneratedClass):
 
 **Things Learned**
 
-Lesson 14 taught me about about the NAO programmable robot and it's use in an educational environment. I learned how to control various movements and actions using the programming blocks. Diving into the blocks I gained an understanding of how actions can be modified or created using python programming. I learned how to download behaviors and implement them into my project to provide additional functionality for my robot simulation.
+Lesson 14 taught us how to use NAO bot motor functions to him walk. We first learned how to combine move to blocks for moving forward and turning a certain amount of degrees. After learning how the code worked for the move to function we were able to create singular blocks for moving in a square or triangle by looping through move functions and adding a random generator. Most importantly we learned how to combine code from other functions which is why we adding a say function inside of our Square or Triangle block.
