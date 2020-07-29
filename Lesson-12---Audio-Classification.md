@@ -1,6 +1,6 @@
-**Lesson 12**: In this lesson, we built a small Flask application to run audio classification of ten different classes of urban noise.
+**Lesson 12**: In this lesson, we dived further into machine learning and concepts of model training. We spent a lot of time trying to process on the Raspberry Pi and experienced various issues with compatibility or efficiency as we maneuvered through steps. Ultimately we ended up using a PC to properly obtain results. In the end, we were able to create an audio classification application capable of analyzing against ten different classes of urban audio. We then ported this into a small Flask application to run on a webpage.
 
-**Preprocessing**
+**Pre-processing**
 
 First, we downloaded the [UrbanSound8k dataset](https://urbansounddataset.weebly.com/urbansound8k.html), and used librosa to load the .wav files and create Mel-Frequency Cepstral Cofficient spectrograms (MFCCSs) for each. When loading files with librosa, they will automatically be loaded with a sample rate of 22.05KHz, normalized bit depths (between -1 and 1), and a single channel (mono). We use librosa's mfcc function to generate MFCCSs for 40 frequencies, and numpy's pad function to standardize the length of each waveform to 174. Therefore, along with the single channel (mono) input, each example has the shape: (40, 174, 1). We then used a pandas dataframe, LabelEncoder, and to_categorical to encode the dataset and labels into numpy arrays to be saved and loaded later for training (x_train, x_test, y_train, y_test, yy, le).
 
