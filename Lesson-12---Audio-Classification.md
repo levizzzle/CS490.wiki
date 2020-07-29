@@ -77,7 +77,7 @@ np.save("./preprocessed/yy.npy", yy)
 np.save("./preprocessed/classes.npy", le.classes_)
 ```
 
-### Constructing and training the model
+**Constructing and training the model**
 
 Next, we constructed, trained, and tested a CNN on our preprocessed dataset using keras.
 
@@ -172,7 +172,7 @@ score = model.evaluate(x_test, y_test, verbose=0)
 print("Testing Accuracy: ", score[1])
 ```
 
-### Flask application
+**Flask application**
 
 Finally, we loaded the model into a simple Flask application to allow a user to upload a short .wav file and view the CNN's predicted classification. We used flask-wtf, wtforms, and flask_uploads to handle the UI and filehandling for the application. Once again, we used librosa to load the .wav and generate MFCCSs for the uploaded example before using it as input for the classifier.
 
