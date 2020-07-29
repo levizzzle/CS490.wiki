@@ -113,7 +113,7 @@ class MyClass(GeneratedClass):
 ```
 
 
-[Link to Youtube Video](https://youtu.be/nHZVGEsWEJo)
+[Link to Youtube Video](https://youtu.be/eA6KgkoHhk8)
 
 **Things Learned**
 
