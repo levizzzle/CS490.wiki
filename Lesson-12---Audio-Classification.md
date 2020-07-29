@@ -278,4 +278,5 @@ if __name__ == "__main__":
 [Link to Youtube Video](https://youtu.be/xVmIANwzey0)
 
 **Things Learned**
+
 In lesson 12 we learned about various Convolutional Neural Networks. Specifically we learned how to train a CNN on audio spectrograms. We learned how to use the librosa python library for standardizing, normalizing and producing spectorgram from audio waveforms as inputs for machine learning models. In the end, we also learned a lot about compatibility between edge devices and certain machine learning libraries as well as what kind of efficiency to expect from a less powerful device.
