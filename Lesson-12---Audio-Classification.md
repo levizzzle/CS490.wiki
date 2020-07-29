@@ -267,6 +267,14 @@ if __name__ == "__main__":
 	app.run()
 ```
 
+**Uploading audio**
+
+![uploading audio](https://cdn.discordapp.com/attachments/727617035328028737/738150114123579422/app_before.png)
+
+**Classification example**
+
+![classification example](https://cdn.discordapp.com/attachments/727617035328028737/738150109166043295/app_after.png)
+
 [Link to Youtube Video](https://youtu.be/xVmIANwzey0)
 
 **Things Learned**
